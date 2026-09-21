@@ -59,16 +59,11 @@ but a real, dominant effect: delivery mode (Express/Same Day vs Standard/Two Day
 explains nearly all of the predictive power (a delivery-mode-only model reaches
 0.90 AUC), because tighter SLA promises leave far less buffer against normal delays.
 
-**Cost, margin & processing time** — Profit margin (~14.9-15.0%) and internal
-order-to-ship processing time (~4.0 days) are both nearly uniform across every
-category and region — the real trade-offs in this business live in last-mile
-delivery mode choices, not in product economics or warehouse speed.
 
 ## Dashboard
 
-5-page Power BI dashboard: Demand Forecasting & Safety Stock, Delivery Risk &
-Performance, Regional Supply Chain Scorecard, Forecast Risk & Predictability, and
-Cost/Margin/Delivery Trade-offs. See `docs/` for screenshots.
+4-page Power BI dashboard: Demand Forecasting & Safety Stock, Delivery Risk &
+Performance, Regional Supply Chain Scorecard, Forecast Risk & Predictability. See `docs/` for screenshots.
 
 ## Data Sources
 
