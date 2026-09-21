@@ -1,0 +1,13 @@
+Region,Category,demand_std,forecasted_demand
+east,Electric Appliances,10.224859100847008,13.87387
+east,Furniture,8.445729630793048,13.922767
+east,Household Items,9.38262265457263,13.907926
+north,Electric Appliances,10.138580166277373,13.853457
+north,Furniture,8.913827886515431,13.832708
+north,Household Items,8.148880212808981,13.900692
+south,Electric Appliances,9.249695405903525,13.831828
+south,Furniture,8.494890207508895,13.859952
+south,Household Items,8.26881791538869,13.877967
+west,Electric Appliances,9.375032133148236,13.812986
+west,Furniture,6.752735381407031,13.887484
+west,Household Items,8.458355367527433,13.856615

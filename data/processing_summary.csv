@@ -1,0 +1,13 @@
+Region,Category,avg_processing_days
+east,Electric Appliances,4.021978021978022
+east,Furniture,3.9820273184759167
+east,Household Items,4.061491699789572
+north,Electric Appliances,3.993549928332537
+north,Furniture,4.0440282169788375
+north,Household Items,3.948288245152023
+south,Electric Appliances,4.002144388849178
+south,Furniture,3.975796492961225
+south,Household Items,4.014380009429514
+west,Electric Appliances,3.9769673704414585
+west,Furniture,3.9588676506169853
+west,Household Items,3.946507083536883

@@ -1,0 +1,8 @@
+model,WAPE,MAE,RMSE,granularity
+"Naive (7-day avg, aggregate)",18.18,27.62,35.2,aggregate
+"SARIMA(0,0,0)+trend",18.08,27.46,34.69,aggregate
+"SARIMA(1,0,1)+trend",18.08,27.47,34.69,aggregate
+Prophet (+India holidays),18.94,28.77,35.64,aggregate
+XGBoost (untuned),53.467919541911954,7.505271005924233,9.569660373190008,granular
+XGBoost (tuned),49.78023604944898,6.987632312813823,8.861328770732289,granular
+"Naive (7-day avg, granular)",53.73,7.54,9.54,granular

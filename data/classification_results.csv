@@ -1,0 +1,3 @@
+model,AUC,recall_delayed,precision_delayed
+Delay Classifier (full features),0.9604,0.87,0.74
+Delay Classifier (delivery_mode only),0.9031,,

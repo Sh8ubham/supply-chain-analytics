@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/cleaned_delivery.csv
+data/cleaned_storedata.csv
+data/demand_features.csv
+data/risk_features.csv
+data/risk_target.csv

@@ -1,0 +1,76 @@
+{
+  "name": "SupplyChainProject Theme",
+  "dataColors": [
+    "#14263F",
+    "#245C96",
+    "#229E98",
+    "#D69E2E",
+    "#6B7280",
+    "#8AB4D8",
+    "#7FCFC9",
+    "#E8C169"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#14263F",
+  "tableAccent": "#245C96",
+  "good": "#229E98",
+  "neutral": "#D69E2E",
+  "bad": "#C0392B",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#14263F"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#3B4656"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#14263F"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E2E6EB" } },
+            "radius": 4
+          }
+        ],
+        "shadow": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#00000022" } },
+            "position": "Outer",
+            "shadowBlur": 8,
+            "shadowDistance": 2,
+            "shadowSpread": 0
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          { "color": { "solid": { "color": "#14263F" } }, "fontSize": 28 }
+        ],
+        "categoryLabels": [
+          { "color": { "solid": { "color": "#6B7280" } }, "fontSize": 12 }
+        ]
+      }
+    }
+  }
+}
