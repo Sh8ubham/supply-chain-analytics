@@ -17,7 +17,7 @@ and reorder points.
 
 - **SQL Server** — staging → cleaning → star schema → output tables pipeline
 - **Python** (pandas, statsmodels, Prophet, XGBoost, scikit-learn) — EDA, forecasting, classification
-- **Power BI** — 5-page interactive dashboard
+- **Power BI** — 4-page interactive dashboard
 
 ## What's in this repo
 
@@ -64,6 +64,22 @@ explains nearly all of the predictive power (a delivery-mode-only model reaches
 
 4-page Power BI dashboard: Demand Forecasting & Safety Stock, Delivery Risk &
 Performance, Regional Supply Chain Scorecard, Forecast Risk & Predictability. See `docs/` for screenshots.
+
+### Demand Forecasting & Safety Stock
+
+![Demand Forecasting & Safety Stock page: forecasted demand and recommended safety stock by region and category, with a model comparison table](docs/Demand%20and%20Safety%20Stock.png)
+
+### Delivery Risk & Performance
+
+![Delivery Risk & Performance page: delay rate by delivery mode, weather condition and delivery partner](docs/Delivery%20Risk%20and%20Performance.png)
+
+### Regional Supply Chain Scorecard
+
+![Regional Supply Chain Scorecard page: forecasted demand, safety stock, reorder point, delay rate and cost by region and category](docs/Regional%20Scorecard.png)
+
+### Forecast Risk & Predictability
+
+![Forecast Risk & Predictability page: coefficient of variation by category, with XYZ and ABC classes](docs/Forecast%20Risk%20and%20Profitability.png)
 
 ## Data Sources
 
