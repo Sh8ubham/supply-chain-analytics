@@ -48,7 +48,8 @@ driver of safety stock in this data.
 
 **Forecast predictability (XYZ analysis)** — Electric Appliances is consistently
 the hardest category to forecast (coefficient of variation up to 0.74) across every
-region; Furniture is consistently the most stable (as low as 0.49). Tested
+region. Furniture is the most stable category in the East and West (as low as 0.49),
+while Household Items is slightly more stable in the North and South. Tested
 Pareto/ABC revenue classification, but found revenue nearly uniform (~7% spread)
 across all region-category combinations — too flat to meaningfully prioritize
 inventory by value alone in this dataset.
